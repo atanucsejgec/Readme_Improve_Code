@@ -206,8 +206,8 @@ pie title Tech Stack
 > **Show all contributors as avatars**
 
 
-<a href="https://github.com/USER/REPO/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=USER/REPO"/>
+<a href="https://github.com/atanucsejgec/Youtube_Video_Downloader_Best_Quality/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=atanucsejgec/Youtube_Video_Downloader_Best_Quality"/>
 </a>
 
 
@@ -328,3 +328,435 @@ graph TD
 </a>
 
 > 💡 **Use all 10 tools above and your README will look better than 95% of repos on GitHub!**
+# More Tools to Improve README Preview 🎨
+
+---
+
+## 1. 📊 Badgen
+> **Faster alternative to Shields.io**
+
+
+<!-- Static Badge -->
+![Version](https://badgen.net/badge/version/1.0.0/blue)
+![License](https://badgen.net/badge/license/MIT/green)
+![Status](https://badgen.net/badge/status/stable/green)
+
+<!-- GitHub Dynamic -->
+![Stars](https://badgen.net/github/stars/USER/REPO)
+![Issues](https://badgen.net/github/issues/USER/REPO)
+![PRs](https://badgen.net/github/prs/USER/REPO)
+![Last Commit](https://badgen.net/github/last-commit/USER/REPO)
+![Release](https://badgen.net/github/release/USER/REPO)
+![License](https://badgen.net/github/license/USER/REPO)
+
+<!-- npm Dynamic -->
+![npm](https://badgen.net/npm/v/PACKAGE_NAME)
+![Downloads](https://badgen.net/npm/dt/PACKAGE_NAME)
+
+
+| | |
+|--|--|
+| 🔗 | [badgen.net](https://badgen.net) |
+| 🎯 | Fast & clean badges |
+| ⚡ | Just paste URL |
+| 💡 | Faster than shields.io |
+
+---
+
+## 2. 🖼️ Social Preview Generator
+> **Auto beautiful repo preview card**
+
+
+<!-- Embed repo preview card -->
+![Preview](https://opengraph.githubassets.com/1/atanucsejgec/Youtube_Video_Downloader_Best_Quality)
+
+
+**Custom Open Graph Image Tools:**
+```
+1. og-image.vercel.app
+2. opengraph.io
+3. placid.app
+4. bannerbear.com
+```
+
+| | |
+|--|--|
+| 🔗 | [opengraph.githubassets.com](https://opengraph.githubassets.com) |
+| 🎯 | Social share preview card |
+| ⚡ | Just paste URL |
+
+---
+
+## 3. 🎨 Flat UI Colors
+> **Perfect color picker for badges & UI**
+
+
+<!-- Use hex colors from flatuicolors.com in badges -->
+![Badge](https://img.shields.io/badge/LABEL-TEXT-1abc9c?style=for-the-badge)
+![Badge](https://img.shields.io/badge/LABEL-TEXT-3498db?style=for-the-badge)
+![Badge](https://img.shields.io/badge/LABEL-TEXT-9b59b6?style=for-the-badge)
+![Badge](https://img.shields.io/badge/LABEL-TEXT-e74c3c?style=for-the-badge)
+
+
+### Best Colors to Use
+```
+Turquoise   #1abc9c
+Green Sea   #16a085
+Emerald     #2ecc71
+Nephritis   #27ae60
+Peter River #3498db
+Belize Hole #2980b9
+Amethyst    #9b59b6
+Wisteria    #8e44ad
+Wet Asphalt #34495e
+Alizarin    #e74c3c
+Carrot      #e67e22
+Sunflower   #f1c40f
+```
+
+| | |
+|--|--|
+| 🔗 | [flatuicolors.com](https://flatuicolors.com) |
+| 🎯 | Color reference for badges |
+| ⚡ | Just pick & use hex code |
+
+---
+
+## 4. 🏗️ Readme.so
+> **Visual drag & drop README builder**
+
+```
+Features:
+✅ Drag & drop sections
+✅ Live preview
+✅ Pre-built templates
+✅ Export markdown
+✅ No coding needed
+```
+
+| | |
+|--|--|
+| 🔗 | [readme.so](https://readme.so) |
+| 🎯 | Visual README builder |
+| ⚡ | No coding needed |
+
+---
+
+## 5. 🎯 Profileme.dev
+> **Complete README generator with UI**
+
+```
+Features:
+✅ Choose your tech stack
+✅ Add social links
+✅ Pick themes
+✅ Auto generates markdown
+✅ Copy & paste ready
+```
+
+| | |
+|--|--|
+| 🔗 | [profileme.dev](https://profileme.dev) |
+| 🎯 | Full README generator |
+| ⚡ | Point & click interface |
+
+---
+
+## 6. 🌈 Simple Icons
+> **1000+ brand SVG icons for badges**
+
+
+<!-- Use any brand icon in shields.io -->
+![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Slack](https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black)
+![Play Store](https://img.shields.io/badge/Play_Store-414141?style=for-the-badge&logo=google-play&logoColor=white)
+![App Store](https://img.shields.io/badge/App_Store-0D96F6?style=for-the-badge&logo=app-store&logoColor=white)
+
+
+| | |
+|--|--|
+| 🔗 | [simpleicons.org](https://simpleicons.org) |
+| 🎯 | Brand icons for badges |
+| ⚡ | Search & use icon slug |
+
+---
+
+## 7. 📸 ScreenToGif
+> **Best tool for demo GIFs**
+
+
+<!-- Record your app demo as GIF -->
+![Demo](demo.gif)
+
+<!-- With size control -->
+<img src="demo.gif" width="300" alt="App Demo"/>
+
+<!-- Side by side GIFs -->
+| Light Mode | Dark Mode |
+|:----------:|:---------:|
+| ![Light](light.gif) | ![Dark](dark.gif) |
+
+
+**Alternative GIF Tools:**
+```
+Windows  → ScreenToGif (best)
+Mac      → Giphy Capture / Kap
+Online   → Ezgif.com
+Android  → AZ Screen Recorder
+```
+
+| | |
+|--|--|
+| 🔗 | [screentogif.com](https://www.screentogif.com) |
+| 🎯 | Record & optimize GIF demos |
+| ⚡ | Record → Edit → Export |
+
+---
+
+## 8. 🎨 Canva / Figma
+> **Custom banner & screenshot design**
+
+<!-- Custom designed banner -->
+![Banner](assets/banner.png)
+
+<!-- Designed feature showcase -->
+![Features](assets/features.png)
+
+<!-- Designed architecture diagram -->
+![Architecture](assets/architecture.png)
+
+
+**What to Design:**
+```
+✅ Project banner/logo
+✅ Feature showcase image
+✅ App screenshots mockup
+✅ Architecture diagram
+✅ Comparison table image
+```
+
+| | |
+|--|--|
+| 🔗 | [canva.com](https://canva.com) / [figma.com](https://figma.com) |
+| 🎯 | Professional custom images |
+| ⚡ | Design & export as PNG |
+
+---
+
+## 9. 📱 Mockup Generator
+> **Put screenshots in device frames**
+
+
+<!-- Device mockup screenshot -->
+![App Mockup](assets/mockup.png)
+
+
+**Best Mockup Tools:**
+```
+1. mockuphone.com      ← Free, many devices
+2. smartmockups.com    ← Professional
+3. shots.so            ← Modern & clean
+4. screely.com         ← Browser mockups
+5. deviceframes.com    ← Free device frames
+6. rotato.app          ← 3D mockups
+```
+
+| | |
+|--|--|
+| 🔗 | [shots.so](https://shots.so) |
+| 🎯 | Professional app screenshots |
+| ⚡ | Upload → Frame → Export |
+
+---
+
+## 10. 🎨 Coolors
+> **Perfect color palette generator**
+
+
+<!-- Use consistent colors across badges -->
+![Badge1](https://img.shields.io/badge/LABEL-TEXT-FF6B6B?style=for-the-badge)
+![Badge2](https://img.shields.io/badge/LABEL-TEXT-4ECDC4?style=for-the-badge)
+![Badge3](https://img.shields.io/badge/LABEL-TEXT-45B7D1?style=for-the-badge)
+![Badge4](https://img.shields.io/badge/LABEL-TEXT-96CEB4?style=for-the-badge)
+
+
+| | |
+|--|--|
+| 🔗 | [coolors.co](https://coolors.co) |
+| 🎯 | Consistent color theme |
+| ⚡ | Generate & use hex codes |
+
+---
+
+## 11. 🖼️ Ezgif
+> **Optimize & edit GIF files**
+
+```
+Features:
+✅ Compress GIF size
+✅ Resize GIF
+✅ Speed up/slow down
+✅ Convert video to GIF
+✅ Add text to GIF
+✅ Crop GIF
+```
+
+| | |
+|--|--|
+| 🔗 | [ezgif.com](https://ezgif.com) |
+| 🎯 | Optimize demo GIFs |
+| ⚡ | Upload → Edit → Download |
+
+---
+
+## 12. 📐 Tableconvert
+> **Easy markdown table generator**
+
+```markdown
+<!-- Generated table -->
+| Feature | Free | Pro |
+|---------|------|-----|
+| Users | 1 | Unlimited |
+| Storage | 1GB | 100GB |
+| Support | ❌ | ✅ |
+| API | ❌ | ✅ |
+```
+
+| | |
+|--|--|
+| 🔗 | [tableconvert.com](https://tableconvert.com) |
+| 🎯 | Generate markdown tables |
+| ⚡ | Import Excel/CSV → Markdown |
+
+---
+
+## 13. 🎯 Markdownlint
+> **Check README for errors**
+
+```bash
+# Install
+npm install -g markdownlint-cli
+
+# Check your README
+markdownlint README.md
+
+# Fix automatically
+markdownlint README.md --fix
+```
+
+**VS Code Extension:**
+```
+Name: markdownlint
+ID: DavidAnson.vscode-markdownlint
+```
+
+| | |
+|--|--|
+| 🔗 | [github.com/DavidAnson/markdownlint](https://github.com/DavidAnson/markdownlint) |
+| 🎯 | Validate README syntax |
+| ⚡ | Run & fix errors |
+
+---
+
+## 14. 👀 GitHub README Preview
+> **Preview README before pushing**
+
+**VS Code Extensions:**
+```
+1. Markdown Preview Enhanced
+   ID: shd101wyy.markdown-preview-enhanced
+
+2. Markdown All in One
+   ID: yzhang.markdown-all-in-one
+
+3. Markdown Preview GitHub Styling
+   ID: bierner.markdown-preview-github-styles
+```
+
+**Online Previewers:**
+```
+1. dillinger.io         ← Live markdown editor
+2. stackedit.io         ← Full markdown editor
+3. markdownlivepreview.com ← Simple preview
+4. readme.so            ← GitHub style preview
+```
+
+| | |
+|--|--|
+| 🎯 | Preview before pushing |
+| ⚡ | Install VS Code extension |
+
+---
+
+## 15. 🎨 Gradient SVG Banner
+> **Custom gradient text banners**
+
+
+<!-- Gradient Banner -->
+![Banner](https://svg-banners.vercel.app/api?type=origin&text1=NotiSync&text2=Receiver&width=800&height=200)
+
+<!-- Luminance Style -->
+![Banner](https://svg-banners.vercel.app/api?type=luminance&text1=Your+Project&width=800&height=200)
+
+<!-- Glitch Style -->
+![Banner](https://svg-banners.vercel.app/api?type=glitch&text1=Your+Project&width=800&height=200)
+
+
+| | |
+|--|--|
+| 🔗 | [svg-banners.vercel.app](https://svg-banners.vercel.app) |
+| 🎯 | Custom gradient text banner |
+| ⚡ | Just paste URL |
+
+---
+
+## 📋 Complete Tool Reference
+
+| # | Tool | Purpose | Type | Cost |
+|---|------|---------|------|------|
+| 1 | 🌊 Capsule Render | Header/Footer | URL | Free |
+| 2 | 🏷️ Shields.io | Badges | URL | Free |
+| 3 | 📊 Badgen | Fast Badges | URL | Free |
+| 4 | 🎯 Skill Icons | Tech Icons | URL | Free |
+| 5 | 📝 Typing SVG | Animated Text | URL | Free |
+| 6 | 🎨 Dividers | Section Lines | URL | Free |
+| 7 | 💻 Carbon | Code Preview | Export | Free |
+| 8 | 📊 Mermaid | Diagrams | Built-in | Free |
+| 9 | 🌈 Simple Icons | Brand Icons | Reference | Free |
+| 10 | 📸 ScreenToGif | Demo GIFs | Software | Free |
+| 11 | 🎨 Canva/Figma | Custom Images | Software | Free |
+| 12 | 📱 Shots.so | App Mockups | Online | Free |
+| 13 | 🎨 Coolors | Color Palette | Online | Free |
+| 14 | 🖼️ Ezgif | GIF Optimizer | Online | Free |
+| 15 | 📐 Tableconvert | MD Tables | Online | Free |
+| 16 | 🏗️ Readme.so | README Builder | Online | Free |
+| 17 | 🎯 Profileme.dev | README Builder | Online | Free |
+| 18 | 🌈 Gradient Banner | SVG Banner | URL | Free |
+| 19 | 👀 Dillinger | MD Preview | Online | Free |
+| 20 | ✅ Markdownlint | MD Validator | CLI/Extension | Free |
+
+---
+
+## 🚀 Perfect Workflow
+
+```
+1. 🎨 Design    → Canva/Figma (banner, mockups)
+2. 📸 Record    → ScreenToGif (demo GIF)
+3. 🖼️ Optimize  → Ezgif (compress GIF)
+4. 📱 Mockup    → Shots.so (device frames)
+5. 💻 Code      → Carbon (code screenshots)
+6. 🌊 Header    → Capsule Render (animated header)
+7. 🏷️ Badges    → Shields.io (project badges)
+8. 🎯 Icons     → Skill Icons (tech stack)
+9. 📐 Tables    → Tableconvert (feature tables)
+10. 📊 Diagrams → Mermaid (architecture)
+11. 👀 Preview  → Dillinger (check it looks right)
+12. ✅ Validate → Markdownlint (fix errors)
+13. 🚀 Push     → GitHub (publish!)
+```
+
+> 💡 **Pro Tip:** Follow the workflow above step by step and your README will look **completely professional** and stand out from every other repo!
