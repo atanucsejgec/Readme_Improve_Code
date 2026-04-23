@@ -22,3 +22,9 @@ pie title Tech Stack
     "XML" : 20
     "Firebase" : 20
 ```
+
+![Views](https://komarev.com/ghpvc/?username=atanucsejgec&color=blueviolet&style=for-the-badge&label=REPO+VIEWS
+
+<a href="https://github.comantonkomarev/github-profile-views-counter/graphs/contributors">
+  <img src="https://contrib.rocks/image?repo=antonkomarev/github-profile-views-counter"/>
+</a>
