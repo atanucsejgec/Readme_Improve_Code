@@ -8,6 +8,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub%20README-181717?style=for-the-badge&logo=github&logoColor=white)](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)
 [![Shields.io](https://img.shields.io/badge/Shields.io-badges-2563EB?style=for-the-badge)](https://shields.io)
 [![Tools](https://img.shields.io/badge/25%2B-tools-8957E5?style=for-the-badge)](#-tier-1--must-use)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
 **A ranked, copy-paste cheat-sheet of the tools that make a GitHub README beautiful — animated headers, badges, skill icons, typing text, diagrams, charts and contributor avatars.**
 
@@ -817,6 +818,12 @@ ID: DavidAnson.vscode-markdownlint
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/atanubiswas7450/)
 
 </div>
+
+## 📄 License
+
+Released under the [MIT License](LICENSE).
+
+---
 
 ---
 
