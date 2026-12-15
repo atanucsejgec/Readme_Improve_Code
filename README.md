@@ -1,4 +1,35 @@
-# Top Tools to Enhance GitHub Repo README Preview 🎨
+<p align="center">
+  <img src="docs/hero.svg" alt="A curated cheat-sheet of the tools that make a GitHub README beautiful: a plain README with just a title turns, tool by tool, into a decorated one with a Capsule Render waving header, Shields.io badges, Skill Icons, a Readme Typing SVG, a Mermaid diagram, a star-history chart and contrib.rocks avatars" width="100%">
+</p>
+
+<div align="center">
+
+[![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)](https://www.markdownguide.org/)
+[![GitHub](https://img.shields.io/badge/GitHub%20README-181717?style=for-the-badge&logo=github&logoColor=white)](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes)
+[![Shields.io](https://img.shields.io/badge/Shields.io-badges-2563EB?style=for-the-badge)](https://shields.io)
+[![Tools](https://img.shields.io/badge/25%2B-tools-8957E5?style=for-the-badge)](#-tier-1--must-use)
+
+**A ranked, copy-paste cheat-sheet of the tools that make a GitHub README beautiful — animated headers, badges, skill icons, typing text, diagrams, charts and contributor avatars.**
+
+<a href="https://atanu.tech/Readme_Improve_Code/"><img src="docs/website.svg" alt="Open the README cheat-sheet" width="266"></a>
+
+[🥇 Tier 1](#-tier-1--must-use) • [📐 Perfect template](#-perfect-repo-readme-template) • [🧰 More tools](#more-tools-to-improve-readme-preview-) • [🌐 Open online](https://atanu.tech/Readme_Improve_Code/)
+
+</div>
+
+---
+
+## ✨ What's inside
+
+### 🏅 The tools, ranked
+
+<p align="center"><img src="docs/tiers.svg" alt="The tools ranked into three tiers: Tier 1 must use (Capsule Render, Shields.io, Skill Icons, Typing SVG), Tier 2 should use (animated dividers, Carbon, Mermaid), Tier 3 nice to have (view counter, contrib.rocks, star history)" width="100%"></p>
+
+### 📐 The anatomy of a great README
+
+<p align="center"><img src="docs/anatomy.svg" alt="The recommended README order: a Capsule Render header, Shields.io badges, a bold tagline, features, a Skill Icons tech-stack row, a Mermaid architecture diagram, contrib.rocks avatars and a Capsule Render wave footer" width="100%"></p>
+
+> Everything below is **copy-paste ready** — swap `USER/REPO` for your own and go.
 
 ---
 
@@ -772,3 +803,31 @@ ID: DavidAnson.vscode-markdownlint
 ```
 
 > 💡 **Pro Tip:** Follow the workflow above step by step and your README will look **completely professional** and stand out from every other repo!
+
+---
+
+## 👨‍💻 Curated by
+
+<div align="center">
+
+**Atanu Biswas**
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/atanucsejgec)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/atanu-biswas-58aa0b28b/)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/atanubiswas7450/)
+
+</div>
+
+---
+
+<div align="center">
+
+⭐ If this cheat-sheet helped your README, please star the repository! ⭐
+
+[🥇 Tier 1](#-tier-1--must-use) • [🌐 Open online](https://atanu.tech/Readme_Improve_Code/)
+
+</div>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8957E5,100:2575FC&height=120&section=footer&animation=fadeIn" width="100%"/>
+</p>
